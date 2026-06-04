@@ -1,0 +1,114 @@
+# ====================== Agent 忽略规则 ======================
+# 类似 .gitignore 的格式，Agent 在扫描文件时会跳过这些目录/文件
+# 每行一个规则，支持：
+#   - 目录名（如 .git）
+#   - 文件名（如 .env）
+#   - 相对路径（如 logs/*.log）
+#   - 注释（以 # 开头）
+
+# Git 相关
+.git
+
+# Python
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Node.js / 前端
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp/
+.pnp.js
+coverage/
+build/
+.DS_Store
+*.tgz
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE / 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+*.sublime-project
+
+# 系统文件
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# 日志和临时文件
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.temp
+.cache/
+
+# 测试和覆盖率
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# 其他常见不需要扫描的
+.gitignore
+.agentignore
+.cursor/
+*.zip
+*.tar
+*.tar.gz
+*.rar
